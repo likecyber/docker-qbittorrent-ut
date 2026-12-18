@@ -10,6 +10,6 @@
   "test_url": "http://localhost:8080",
   "upstream_image": "ghcr.io/hotio/base",
   "upstream_tag": "alpinevpn",
-  "upstream_tag_sha": "alpinevpn-fcbf9b2",
+  "upstream_tag_sha": "alpinevpn-a9e1c5d",
   "version": "5.1.4"
 }
